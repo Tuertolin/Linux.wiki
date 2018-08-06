@@ -16,6 +16,8 @@ I will follow this guide: https://www.linode.com/docs/web-servers/lamp/install-l
 
 `$sudo systemctl restart apache2`
 
+
+
 Configure virtual host
 
 `$sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/example.com.conf`
@@ -71,5 +73,30 @@ Install dependencies
 Configure Apache
 `$sudo a2enmod rewrite`
 
+## 3. Installing MAGENTO
 
+Modify the virtual host file for your Magento site to resemble the example below. If you have not previously created a virtual host file, do so now and refer to the Configure Virtual Hosts section of the LAMP on Ubuntu 16.04 guide for additional guidance.
 
+/etc/apache2/sites-available/example.com.conf
+ 
+<Directory /var/www/html/example.com/public_html>
+    Require all granted
+</Directory>
+<VirtualHost *:80>
+    ServerName example.com
+    ServerAlias www.example.com
+    ServerAdmin webmaster@localhost
+    DocumentRoot /var/www/html/example.com/public_html
+
+    ErrorLog /var/www/html/example.com/logs/error.log
+    CustomLog /var/www/html/example.com/logs/access.log combined
+
+    <Directory /var/www/html/example.com/public_html>
+        Options Indexes FollowSymLinks MultiViews
+        AllowOverride All
+    </Directory>
+
+</VirtualHost>
+The Directory block inside the Virtual Host block should point to the directory where you plan to install Magento. For simplicity, we will be installing it in our web root, but if you want to put it elsewhere (e.g., a subdirectory of your web root), modify this setting.
+
+It’s important to note the value of AllowOverride as this affects which settings in each directory’s .htaccess file will apply and which will be ignored. If you’re not sure if the All option is optimal for your site, refer to the Apache documentation for more information on this setting.

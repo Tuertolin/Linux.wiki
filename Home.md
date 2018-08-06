@@ -54,7 +54,16 @@ Create the folder that we have especified above
 
 `$sudo mkdir -p /var/www/html/example.com/{public_html,logs}`
 
+Link your virtual host file from the sites-available directory to the sites-enabled directory:
 
+`$sudo a2ensite example.com.conf`
+
+Disable the default virtual host to minimize security risks:
+
+`$sudo a2dissite 000-default.conf`
+
+Reload Apache
+`$sudo systemctl reload apache2`
 
 Install dependencies
 `$sudo apt-get install php7.2-common php7.2-gd php7.2-mcrypt php7.2-curl php7.2-intl php7.2-xsl php7.2-mbstring php7.2-zip php7.2-iconv mysql-client`

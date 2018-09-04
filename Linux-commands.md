@@ -11,3 +11,62 @@ You can attach that to the end of your ~/.bashrc file to have it persist between
 You can also get creative with some colours. Here's what I use on my servers:
 `export PS1='\[\033[0;35m\]\h\[\033[0;33m\] \w\[\033[00m\]: '`
 
+Just to expand on Oli's answer (and so that I have a bookmark for those short-hand symbols):
+
+The bash prompt (stefano@linux:~$) is only the first of a couple of prompts you might see:
+
+    PS1: the default prompt you see when you open a shell
+
+    It's value is stored in an environment variable called PS1. To see its value, type
+
+    echo $PS1
+
+    This will give you something like
+
+    \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$
+
+    To change it, you can set a new value for the variable:
+
+    export PS1="\u > "
+
+    This will result in a prompt like this:
+
+    stefano > 
+
+    PS2: is your secondary prompt. This gets shown when a command is not finished. Type echo "asd and hit enter, the secondary prompt will let you enter more lines until you close the inverted commas.
+
+    PS3 is the prompt used for select(2)
+
+    PS4 is the prompt used for alt text stack traces (default: +)
+
+To make the changes permanent, you append them to the end of .bash_profile (or .bashrc, see this question) in your home directory.
+
+Here's a more or less complete list of shorthand that you can use when composing these:
+
+    \a     The 'bell' character
+    \A     24h Time
+    \d     Date (e.g. Tue Dec 21)
+    \e     The 'escape' character
+    \h     Hostname (up to the first ".")
+    \H     Hostname
+    \j     No. of jobs currently running (ps)
+    \l     Current tty
+    \n     Line feed
+    \t     Time (hh:mm:ss)
+    \T     Time (hh:mm:ss, 12h format)
+    \r     Carriage return
+    \s     Shell (i.e. bash, zsh, ksh..)
+    \u     Username
+    \v     Bash version
+    \V     Full Bash release string
+    \w     Current working directory
+    \W     Last part of the current working directory
+    \!     Current index in history
+    \#     Command index
+    \$     A "#" if you're root, else "$"
+    \\     Literal Backslash
+    \@     Time (12h format with am/pm)
+
+You can of course insert any literal string, and any command:
+
+export PS1="\u \$(pwd) > "

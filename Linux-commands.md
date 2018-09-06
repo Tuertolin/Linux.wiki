@@ -72,3 +72,7 @@ You can of course insert any literal string, and any command:
 export PS1="\u \$(pwd) > "
 
 Checked the location of your current working directory `pwd`
+
+At the beginning of a script, add #!/bin/bash
+Then you will be able to run the command from anywhare. 
+`#!/bin/bash`

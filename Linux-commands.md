@@ -76,3 +76,7 @@ Checked the location of your current working directory `pwd`
 At the beginning of a script, add #!/bin/bash
 Then you will be able to run the command from anywhare. 
 `#!/bin/bash`
+
+EXCELLENT
+[https://linuxconfig.org/bash-scripting-tutorial-for-beginners](https://linuxconfig.org/bash-scripting-tutorial-for-beginners)
+

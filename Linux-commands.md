@@ -70,3 +70,5 @@ Here's a more or less complete list of shorthand that you can use when composing
 You can of course insert any literal string, and any command:
 
 export PS1="\u \$(pwd) > "
+
+Checked the location of your current working directory `pwd`

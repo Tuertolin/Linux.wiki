@@ -80,3 +80,5 @@ Then you will be able to run the command from anywhare.
 EXCELLENT
 [https://linuxconfig.org/bash-scripting-tutorial-for-beginners](https://linuxconfig.org/bash-scripting-tutorial-for-beginners)
 
+# Permissions
+stat -c "%a %n" *

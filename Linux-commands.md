@@ -85,3 +85,7 @@ EXCELLENT
 
 # Permissions
 stat -c "%a %n" *
+
+# List users
+`cut -d: -f1 /etc/passwd`
+`getent passwd`

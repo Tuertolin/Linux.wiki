@@ -9,6 +9,7 @@
 I will follow this guide: https://www.linode.com/docs/web-servers/lamp/install-lamp-stack-on-ubuntu-16-04/ 
 
 `$sudo apt install tasksel`
+
 `$sudo tasksel install lamp-server`
 
 `$sudo a2dismod mpm_event`

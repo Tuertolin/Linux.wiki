@@ -2,9 +2,9 @@
 
 ## 1. Environment
 
-`$sudo apt-update`
+`$sudo apt-get update`
 
-`$sudo apt-upgrade`
+`$sudo apt-get upgrade`
 
 ## 2. Install LAMP
 I will follow this guide: https://www.linode.com/docs/web-servers/lamp/install-lamp-stack-on-ubuntu-16-04/ 

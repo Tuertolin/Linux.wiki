@@ -3,6 +3,7 @@
 ## 1. Environment
 
 `$sudo apt-update`
+
 `$sudo apt-upgrade`
 
 ## 2. Install LAMP
@@ -13,6 +14,7 @@ I will follow this guide: https://www.linode.com/docs/web-servers/lamp/install-l
 `$sudo tasksel install lamp-server`
 
 `$sudo a2dismod mpm_event`
+
 `$sudo a2enmod mpm_prefork`
 
 `$sudo systemctl restart apache2`

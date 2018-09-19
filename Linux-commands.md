@@ -89,3 +89,6 @@ stat -c "%a %n" *
 # List users
 `cut -d: -f1 /etc/passwd`
 `getent passwd`
+
+# History commands
+`history > print.txt`

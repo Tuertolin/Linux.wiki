@@ -26,3 +26,28 @@ Create your virtual host: [dev virtual host sample](https://github.com/Cocolabs-
 `~$ sudo a2enmod rewrite`
 
 `~$ sudo a2enmod ssl`
+
+3. Configure the Virtual Hosts
+
+5. Install MongoDB
+
+Import the Public Key:
+`~$ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 9DA31620334BD75D9DCB49F368818C72E52529D4`
+
+Create a list file for Mongo: (Ubuntu 18.04)
+`~$ echo "deb [ arch=amd64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/4.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.0.list`
+
+Reload local package database
+`~$ sudo apt-get update`
+
+Install Mongo
+`~$ sudo apt-get install -y mongodb-org`
+
+Run MongoDB Community Edition
+
+Start Mongo
+`~$ sudo service mongod start`
+
+User Mongo on console
+`~$ mongo --host 127.0.0.1:27017`
+

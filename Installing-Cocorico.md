@@ -51,3 +51,11 @@ Start Mongo
 User Mongo on console
 `~$ mongo --host 127.0.0.1:27017`
 
+6. Install PHP MongoDB Driver
+
+On Ubuntu you can just do:
+  sudo apt-get install php-mongodb
+or the same for specific PHP version:
+  sudo apt-get install php5.6-mongo
+or
+  sudo apt-get install php7.0-mongodb

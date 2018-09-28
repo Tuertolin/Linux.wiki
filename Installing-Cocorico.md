@@ -59,3 +59,20 @@ or the same for specific PHP version:
   sudo apt-get install php5.6-mongo
 or
   sudo apt-get install php7.0-mongodb
+
+I have used: 
+`~$ sudo apt-get install php-mongodb`
+
+7. Install PHP 7.1
+
+`~$ sudo apt-get install software-properties-common`
+
+`~$ sudo add-apt-repository ppa:ondrej/php`
+
+`~$ sudo apt-get update`
+
+`~$ sudo apt-get install php7.1`
+
+`sudo apt-cache search php7.1`
+
+https://stackoverflow.com/questions/24351260/how-to-check-which-php-extensions-have-been-enabled-disabled-in-ubuntu-linux-12

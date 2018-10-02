@@ -116,5 +116,16 @@ HOw to find the files:
 
 `~$ php -i |grep php\.ini`
 
+8. MySQL
+
+Should I install MySQL? I don't understand. I will install MySQL Server
+
+`~$ sudo apt-get install mysql-server`
+
+`~$ systemctl start mysql`
+`~$sudo mysql -u root`
+
+`CREATE DATABASE IF NOT EXISTS CocoricoDB DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;`
+`GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES, REFERENCES ON CocoricoDB.* TO admin@localhost IDENTIFIED BY 'Password';`
 
 https://stackoverflow.com/questions/24351260/how-to-check-which-php-extensions-have-been-enabled-disabled-in-ubuntu-linux-12

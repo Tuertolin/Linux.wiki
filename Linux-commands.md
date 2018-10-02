@@ -109,3 +109,8 @@ $scp -i ~/Desktop/amazon.pem ubuntu@ec2-54-166-128-20.compute-1.amazonaws.com:/d
 This command will download a file /data/ecoli_ref-5m-trim.fastq.gz from Amazon instance to your ~/Download folder in your laptop.
 
 Note: You can use asterisk(*) to download multiple files, like *.fasta.gz.
+
+## Searching files
+
+https://www.howtoforge.com/tutorial/linux-search-files-from-the-terminal/
+

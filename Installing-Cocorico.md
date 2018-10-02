@@ -73,6 +73,24 @@ I have used:
 
 `~$ sudo apt-get install php7.1`
 
-`sudo apt-cache search php7.1`
+`~$ sudo apt-cache search php7.1`
+
+
+
+7. Activate modules: 
+
+In order to check the modules that I have activated:
+
+`~$ php -m`
+
+`~$ sudo apt-get install php7.2-curl php7.2-intl php7.2-soap php7.2-sqlite3 php7.2-opcache`
+
+`~$ sudo apt-get install php-imagick`
+
+`~$ sudo apt-get install php7.2-gd`
+
+`~$ sudo apt-get install php7.2-mysql`
+
+
 
 https://stackoverflow.com/questions/24351260/how-to-check-which-php-extensions-have-been-enabled-disabled-in-ubuntu-linux-12

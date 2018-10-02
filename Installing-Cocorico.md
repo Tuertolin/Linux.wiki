@@ -91,6 +91,30 @@ In order to check the modules that I have activated:
 
 `~$ sudo apt-get install php7.2-mysql`
 
+And last, add the following lines on PHP.ini 
+
+Create a phpinfo.php file in order to know where is the PHP.ini file:
+`<?php`
+`phpinfo();`
+`?>`
+
+In order to work, we need to install 
+`~$ sudo apt install libapache2-mod-php7.2'
+
+Add the following lines to php.ini:
+
+`curl.cainfo = "pathto/cacert.pem"`
+`memory_limit = 256M`
+`upload_max_filesize = 12M (as cocorico.user_img_max_upload_size)`
+`post_max_size = 240M`
+
+Set the same php timezone to php and php-cli php.ini file:
+
+`date.timezone = UTC  `
+
+HOw to find the files:
+
+`~$ php -i |grep php\.ini`
 
 
 https://stackoverflow.com/questions/24351260/how-to-check-which-php-extensions-have-been-enabled-disabled-in-ubuntu-linux-12

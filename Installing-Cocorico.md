@@ -128,4 +128,13 @@ Should I install MySQL? I don't understand. I will install MySQL Server
 `CREATE DATABASE IF NOT EXISTS CocoricoDB DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;`
 `GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES, REFERENCES ON CocoricoDB.* TO admin@localhost IDENTIFIED BY 'Password';`
 
+
+## Application installation
+Get project sources
+
+1. 
+`/var/www/cocorico.local$ sudo git clone https://github.com/Cocolabs-SAS/cocorico Symfony`
+
+
+
 https://stackoverflow.com/questions/24351260/how-to-check-which-php-extensions-have-been-enabled-disabled-in-ubuntu-linux-12

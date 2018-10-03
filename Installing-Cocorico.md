@@ -123,7 +123,8 @@ Should I install MySQL? I don't understand. I will install MySQL Server
 `~$ sudo apt-get install mysql-server`
 
 `~$ systemctl start mysql`
-`~$sudo mysql -u root`
+
+`~$ sudo mysql -u root`
 
 `CREATE DATABASE IF NOT EXISTS CocoricoDB DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;`
 `GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES, REFERENCES ON CocoricoDB.* TO admin@localhost IDENTIFIED BY 'Password';`
@@ -145,15 +146,15 @@ Get project sources
 Install composer
 If you don't have Composer yet, run the following command in the root folder of your Symfony project:
 
-`sudo chmod 757 /var/www/cocorico.local/Symfony`
+`~$ sudo chmod 757 /var/www/cocorico.local/Symfony`
 
-`cd /var/www/cocorico.local/Symfony`
+`~$ cd /var/www/cocorico.local/Symfony`
 
-`curl -s http://getcomposer.org/installer | php`
+`~$ curl -s http://getcomposer.org/installer | php`
 
+## Install Cocorico dependencies
+`~$ php composer.phar install`
 
-Install Cocorico dependencies
-php composer.phar install
 Or to speed up:
 
 php composer.phar install --prefer-dist -vvv
@@ -161,5 +162,11 @@ Or in case of error with tarball (slower):
 
 php composer.phar install --prefer-source -vvv
 This command will ask you the values of some of your application parameters. You will find more informations on them in the following chapter.
+
+`~$ sudo apt-get install php7.2-mbstring`
+
+`~$ sudo apt-get install php7.2-xml`
+
+`~$ sudo apt-get install zip unzip php7.2-zip`
 
 https://stackoverflow.com/questions/24351260/how-to-check-which-php-extensions-have-been-enabled-disabled-in-ubuntu-linux-12

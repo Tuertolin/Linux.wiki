@@ -145,8 +145,11 @@ Get project sources
 Install composer
 If you don't have Composer yet, run the following command in the root folder of your Symfony project:
 
-cd Symfony
-curl -s http://getcomposer.org/installer | php
+`sudo chmod 757 /var/www/cocorico.local/Symfony`
+
+`cd /var/www/cocorico.local/Symfony`
+
+`curl -s http://getcomposer.org/installer | php`
 
 
 Install Cocorico dependencies

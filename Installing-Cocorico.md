@@ -79,6 +79,18 @@ I have used:
 
 7. Activate modules: 
 
+- curl (>= 7.36)
+- intl
+- fileinfo
+- openssl
+- soap
+- exif
+- mongodb
+- imagick
+- pdo_sqlite
+- pdo_mysql
+- opcache
+
 In order to check the modules that I have activated:
 
 `~$ php -m`

@@ -114,3 +114,7 @@ Note: You can use asterisk(*) to download multiple files, like *.fasta.gz.
 
 https://www.howtoforge.com/tutorial/linux-search-files-from-the-terminal/
 
+Orginize folders by size
+
+`du -hs * | sort -h`
+

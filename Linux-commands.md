@@ -118,3 +118,9 @@ Orginize folders by size
 
 `du -hs * | sort -h`
 
+List of running services under systemctl
+
+`ystemctl | grep running`
+
+`systemctl list-unit-files | grep enabled`
+

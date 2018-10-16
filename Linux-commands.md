@@ -124,3 +124,6 @@ List of running services under systemctl
 
 `systemctl list-unit-files | grep enabled`
 
+How to use Systemctl (Genial)
+
+[https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)

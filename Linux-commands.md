@@ -118,12 +118,32 @@ Orginize folders by size
 
 `du -hs * | sort -h`
 
-List of running services under systemctl
+## List of running services under systemctl
 
 `ystemctl | grep running`
 
 `systemctl list-unit-files | grep enabled`
 
-How to use Systemctl (Genial)
+## How to use Systemctl (Genial)
 
 [https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
+
+## How to check open ports
+
+
+## List Users
+`cut -d: -f1 /etc/passwd`
+
+`cat /etc/passwd`
+
+## Create users
+
+`sudo adduser <username>`
+
+## List groups
+
+`groups`
+
+## To add an existing user to an existing group you can use the same command:
+
+`sudo adduser <username> <groupname>`

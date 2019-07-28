@@ -147,3 +147,20 @@ Orginize folders by size
 ## To add an existing user to an existing group you can use the same command:
 
 `sudo adduser <username> <groupname>`
+
+Byobu
+
+
+
+    Split screen horizontally:
+        Shift+F2 or
+        Ctrl+A then |
+
+    Split screen vertically:
+        Ctrl+F2 or
+        Ctrl+A then %
+
+    Switch focus:
+        Shift+↑ ↓ ← → or
+        Ctrl+A then ↑ ↓ ← →
+

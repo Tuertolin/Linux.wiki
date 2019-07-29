@@ -165,6 +165,17 @@ Orginize folders by size
         Shift+↑ ↓ ← → or
         Ctrl+A then ↑ ↓ ← →
 
+
+
+You can easily toggle on/off the use of the F-keys inside of Byobu (tmux) by pressing either:
+
+    shift-F12 (in tmux)
+
+    ctrl-a-! (in screen)
+
+
+
+
 ## How to burn an ISO file to a usb drive
 
 **dd**
